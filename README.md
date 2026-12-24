@@ -8,16 +8,11 @@
 
 ## How a story gets made
 
-```mermaid
-flowchart LR
-    A["Market data"] --> B["Measure about 40 coins<br/>and 30 market series"]
-    B --> C{"Rare against its<br/>own history?"}
-    C -- no --> X["No story"]
-    C -- yes --> D["Fill sentence templates<br/>written by hand"]
-    D --> E{"Passes the<br/>copy desk?"}
-    E -- no --> Y["Dropped"]
-    E -- yes --> F["Published with its<br/>chart and source"]
-```
+1. **Measure.** Every four hours it reads about 40 large coins and some 30 market series.
+2. **Look for what's rare.** A reading only counts if it's unusual against its own history.
+3. **Write.** The figures go into sentence templates that were written by hand.
+4. **Check.** An automated copy desk reads every story, and one that fails a check is dropped.
+5. **Publish.** The story goes out with its chart and its source.
 
 No language model writes anything while the site is running. The same data always produces the same words, so a sentence can be traced back to the number behind it.
 
